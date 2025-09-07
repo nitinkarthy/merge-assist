@@ -24,9 +24,6 @@ class MergirafImplIntegrationTest {
              val theirsFileTmp = createTempFileFrom(tempDir, "Example.java.theirs")
              val originalFileTmp = createTempFileFrom(tempDir, "Example.java.inrepo")
 
-            val initialOursFile = oursFileTmp.readText()
-            val initialOriginalFile = originalFileTmp.readText()
-
             printFiles(
                 "base" to baseFileTmp,
                 "ours" to oursFileTmp,
