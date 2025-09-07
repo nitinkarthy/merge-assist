@@ -1,0 +1,8 @@
+public class Example {
+    private final String NAME_OF_CITY;
+    private int age;
+
+    public String getNameOfCity() {
+        return NAME_OF_CITY;
+    }
+}

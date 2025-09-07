@@ -1,0 +1,31 @@
+public class Example {
+<<<<<<< src/test/resources/merge-samples/Example.java.ours
+    private final String NAME_OF_CITY;
+||||||| src/test/resources/merge-samples/Example.java.base
+    private final String nameOfCity;
+=======
+
+>>>>>>> src/test/resources/merge-samples/Example.java.theirs
+    private int age;
+<<<<<<< src/test/resources/merge-samples/Example.java.ours
+
+||||||| src/test/resources/merge-samples/Example.java.base
+
+=======
+
+    private final String NAME_OF_CITY;
+    private final String NAME_OF_COUNTRY;
+
+   public getNameOfCountry() {
+        return NAME_OF_COUNTRY;
+    }
+
+>>>>>>> src/test/resources/merge-samples/Example.java.theirs
+    public String getNameOfCity() {
+<<<<<<< src/test/resources/merge-samples/Example.java.base
+        return nameOfCity;
+=======
+        return NAME_OF_CITY;
+>>>>>>> src/test/resources/merge-samples/Example.java.theirs
+    }
+}
